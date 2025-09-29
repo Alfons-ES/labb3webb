@@ -1,0 +1,146 @@
+body {
+    background-image: url("bilder/norway.webp");
+    background-size:cover;
+    font-family:'Times New Roman', Times, serif;
+    position: relative;
+} /* Backgrounds bild blir norgeflaggan. Byter fonten på heal sidan till times, samt gör att allt ska vara positon: relative (vilket det redan är egentligen). */
+
+article {
+    text-align: center;
+} /*hela landing pagens text (och bilder är centrerade*/
+
+nav {
+    background: rgb(161, 48, 48);
+} /*all navigering på sidan, huvudnavigering och undernavigering, får bakgrundsfärg.*/
+
+.white {
+    background: rgba(253, 253, 253, 0.799);
+    padding: 10px;
+}/* la denna transparanta vita innanför bodyn för att skapa ett kontrast mellan norge flaggan och det som man ska kunna läsa/se.*/
+
+table {
+    float: left;
+    background: white;
+    border-collapse: collapse;
+    border-radius: 10px;
+} /*tabbelen stylas, ingen border, med rundade kanter och en float så de läggs bredvid varandra.*/
+
+th, td {
+    padding: 5px;
+}
+
+#year1 {
+    position: absolute;
+    left: 20vw;
+    top: 200%;
+} /* tabbel ett blir absolut positionerad till vänster.*/
+
+#year2 {
+    position: absolute;
+    right: 20vw;
+    top: 200%;
+}/* tabbel två blir absolut positionerad till höger.*/
+
+li {
+    color: white;
+    padding-right: 20px;
+    margin-bottom: 10px;
+}/*listor (texten i navigeringen) får mellanrum och textfärgen vit.*/
+
+
+.mainnav {
+    font-size: 24px;
+   display: flex;
+   padding: 10px;
+   border-radius: 10px;
+} /*huvudnavigeringen får fontstorlek 24, padding och rundade kanter samt använder flexbox för att lägga ul till höger om norgeflaggan. Rows istället för kolumner.*/
+
+ul {
+    display: flex;
+    list-style-type: none;
+} /*tar bort . från listan och själva listan i sig får flexbox, så även navigering till sidan läggs i rows. utan denna hade kurser, bilder, kontakt och om landat som kolumn till höger om norge flaggan. */
+
+
+a {
+    background: rgb(15, 0, 110);
+    padding: 5px;
+    text-decoration: none;
+    color: white;
+    border-radius: 10px;
+} /*länkar får blå bakgrundsfärg och ingen understrykning, samt rundade kanter.*/
+
+a:hover {
+    background: rgb(28, 28, 28);
+
+} /*när man har muspekaren över länkar blir de svarta*/
+
+a:active {
+    background: rgb(23, 0, 172);
+
+} /*när man klickar på länkarna blir de blå.*/
+
+
+a:visited {
+    color: rgb(173, 173, 173);
+} /*länkar man varit på blir grå*/
+
+.undernav {
+    float: left;
+    margin:10px 0 0 70px;
+    font-size: 32px;
+    border-radius: 10px;
+} /*navigeringen för bilderna. Läggs till vänster om bilder med avrundade kanter och en annan tecken storlek. (och lite mellanrum)*/
+
+.bilder {
+    padding: 20px;
+    border-radius: 10px;
+    background-color: rgb(30, 6, 85);
+    float: right;
+} /*bilderna floatas till höger om undernaven, får en blå bakgrundsfärg med padding och avrundade kanter.*/
+
+form {
+    margin-bottom: 150px;
+} /*hela formuläret har margin neråt så skicka och nollställ inte täcks av footern*/
+
+fieldset {
+    border: 1px solid black;
+    border-radius: 20px;
+} /*bordern på hela formuläret får rundade kanter*/
+
+legend {
+    border-bottom: 1px solid black;
+    padding: 0 10px;
+} /*texten "kontaktformulär får "understryking"*/
+
+input {
+    border: 1px solid black;
+    border-radius: 20px;
+    padding: 10px;
+    margin: 5px 0;
+} /*där man skriver får rundadekanter osv*/
+
+textarea {
+    width: 20%;
+    height: 100px;
+    border-radius: 20px;
+    padding: 10px;
+    resize: none;
+} /*meddelandet, tog bort resize knappen osvosv*/
+
+select {
+    border: 1px solid black;
+    border-radius: 20px;
+    padding: 10px;
+}
+
+footer {
+    background-color: rgb(30, 6, 85);
+    color: white;
+    position: fixed;
+    bottom: 0;
+    margin-left: auto;
+    margin-right: auto;
+    left: 0;
+    right: 0;
+    text-align: center;
+} /* hamnar i mitten och längst ner, footern läggs som position fixed så den alltid är där. Kom på lite sent att jag kunde gjort detta för mainnaven där detta även hade varit passande. Särskillt om sidan krävde mer skrollande.*/
